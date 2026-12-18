@@ -29,7 +29,7 @@ CI overwrites the block below on every export.
 | --- | --- | --- |
 | en_US | English (USA) | `████████████████████` 100.00% |
 | es_ES | Español (España) | `████████████████████` 98.93% |
-| pt_BR | Portuguese (Brasil) | `█████████████████░░░` 83.69% |
+| pt_BR | Portuguese (Brasil) | `█████████████████░░░` 84.00% |
 | uk_UA | Ukrainian (Ukraine) | `███████████████░░░░░` 77.42% |
 | ca_ES | Català (Espanya) | `███████████████░░░░░` 75.79% |
 | es_CR | Español (Costa Rica) | `██████████████░░░░░░` 72.30% |
@@ -47,7 +47,7 @@ xychart-beta
     title "Translation coverage (%)"
     x-axis ["en_US", "es_ES", "pt_BR", "uk_UA", "ca_ES", "es_CR", "ro_RO", "de_GE", "pl_PL", "bg_BG", "ja_JA", "fr_FR", "pt_PT", "ru_RU"]
     y-axis "%" 0 --> 100
-    bar [100, 98.93, 83.69, 77.42, 75.79, 72.30, 69.28, 67.84, 67.67, 16.30, 16.33, 3.41, 1.82, 0.01]
+    bar [100, 98.93, 84, 77.42, 75.79, 72.30, 69.28, 67.84, 67.67, 16.30, 16.33, 3.41, 1.82, 0.01]
 ```
 
 ## Contribute
